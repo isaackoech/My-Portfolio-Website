@@ -1,0 +1,58 @@
+You are editing a cloned portfolio website. Keep the layout, styling, animations, and structure exactly the same, but replace all personal information so that it reflects the new owner.
+
+Owner Information:
+Full Name: Isaac Koech
+Display Name (top navigation / hero section): Isaac
+Email: isaac1kiplangat@gmail.com
+Location: Kenya
+
+Professional Profile:
+Isaac Koech is a Mathematics and Geography teacher and certified Data Analyst. He holds a Bachelor of Education (Arts) in Mathematics and Geography from Karatina University and a Certified Data Analyst credential from Digital World Tech Academy. He has experience teaching secondary school students (Form 1–4 / Grade 9–12) and working with data analytics tools.
+
+Work Experience (replace all existing jobs with these):
+
+1. Mathematics and Geography Teacher  
+Nanyuki High School  
+March 2023 – Present  
+- Teach Mathematics and Geography to Form 1–4 students.
+- Manage classes of approximately 45–50 students.
+- Prepare lesson plans, assessments, and student performance reports.
+- Assist as Patron of the Catholic Action Group.
+- Support student activities as Assistant Patron of the Drama Club.
+
+2. Mathematics and Geography Teacher  
+Umoja Tulwet Secondary School  
+August 2021 – February 2023  
+- Taught Mathematics and Geography to secondary school students.
+- Led the Mathematics Club and mentored students in problem solving.
+- Prepared examinations and evaluated student performance.
+
+Skills (replace existing skills with these):
+- Data Analysis
+- Microsoft Excel
+- Power BI
+- MySQL
+- Data Visualization
+- Business Analysis
+- Data Entry
+- Teaching & Curriculum Development
+
+Education:
+Bachelor of Education (Arts) – Mathematics & Geography  
+Karatina University, Kenya – 2021
+
+Certified Data Analyst  
+Digital World Tech Academy – 2024–2025
+
+Additional Experience:
+- Assistant Patron, Drama Club
+- Assistant Patron, Catholic Action Group
+- Volunteer Member, Kenya Red Cross Society (Karatina University Chapter)
+- Chairperson, Catholic Student Association (2017–2019)
+
+Instructions:
+- Replace all job titles, descriptions, and names from the original website with the information above.
+- Ensure the name displayed prominently in the hero section is “Isaac”.
+- Ensure the full name “Isaac Koech” appears in the About section and metadata where appropriate.
+- Maintain the existing design, colors, fonts, and layout of the site.
+- Ensure all sections remain professional and consistent with a portfolio website.
